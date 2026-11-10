@@ -236,4 +236,3 @@ dependencies:
       - uvicorn==0.54.0
       - watchdog==7.1.0
       - websockets==17.4
-prefix: C:\Users\oswal\anaconda3\envs\proyecto_ia
