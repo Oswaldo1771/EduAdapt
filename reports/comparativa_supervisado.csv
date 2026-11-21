@@ -1,0 +1,9 @@
+Escenario,Modelo,CV_Recall_Reprobado,CV_F1,CV_AUC,Test_Recall_Reprobado,Test_F1,Test_AUC
+Con G1 y G2,Regresión Logística,0.8662,0.854,0.97,0.8462,0.898,0.9768
+Con G1 y G2,Árbol de Decisión,0.7795,0.7983,0.901,0.7692,0.7692,0.8734
+Con G1 y G2,Random Forest,0.8952,0.8647,0.9648,0.8846,0.8679,0.9742
+Con G1 y G2,KNN,0.5686,0.6509,0.8716,0.6538,0.7083,0.8306
+Sin G1 y G2,Regresión Logística,0.3376,0.4011,0.6326,0.3077,0.4,0.7148
+Sin G1 y G2,Árbol de Decisión,0.2986,0.3853,0.5693,0.3077,0.4211,0.6226
+Sin G1 y G2,Random Forest,0.2714,0.3623,0.6627,0.3077,0.4211,0.7025
+Sin G1 y G2,KNN,0.2695,0.339,0.5851,0.2308,0.2791,0.4949
