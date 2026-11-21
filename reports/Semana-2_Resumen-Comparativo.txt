@@ -1,0 +1,36 @@
+SEMANA 2 - RESUMEN COMPARATIVO
+
+////// APRENDIZAJE SUPERVISADO //////
+Se usó la técnica de aprendizaje supervisado para crear un modelo capaz de predecir si un estudiante está en riesgo de reprobar o aprobar para el final del curso en G3 con G1 y G2 o sin ninguna calificación parcial. 
+Se compararon los siguientes algoritmos de clasificación 
+ - Regresión Logística
+ - Árbol de Decisión
+ - Random Forest
+ - KNN 
+El aprendizaje supervisado permitió retroalimentar la eficiencia de los algoritmos con:
+ - Recall
+ - F1-Score
+ - ROC-AUC
+Para ello se usó validación cruzada dividiendo el dataset en cinco bloques más el test set para medir las métricas adecuadamente.
+Mejor modelo con G1 y G2: 
+    Random Forest lidera en Recall de la clase reprobado con 0.88, acompañado de un F1-Score de 0.87 y un ROC-AUC de 0.97 en prueba, 
+    Regresión Logística (Recall de 0.85, F1 de 0.90 y ROC-AUC de 0.98).
+Mejor modelo sin G1 y G2 (detección temprana): 
+    Random Forest y Regresión Logística encabezan el escenario sin calificaciones parciales con un Recall de 0.31, F1-Score de 0.42 y 0.40 respectivamente, y ROC-AUC de 0.70 y 0.71.
+
+////// APRENDIZAJE NO SUPERVISADO //////
+El aprenizaje no supervisado permite encontrar patrones que no están a simple vista en los conjuntos de datos. Permite analizar de mejor forma grandes volúmenes de información al agruparlos en conjuntos que permitan analizar varios registros a la vez.
+El modelo desarrollado agrupa en conjuntos a los alumnos que tienen un comportamiento parecido.
+Usando elbow method y silhouette score se pudieron definir cuatro grupos principales en los que se pueden dividir los estudiantes.
+
+ - Perfil de estudiante 0: tienen un tiempo de estudio bajo, tiempo libre moderado, pero con pocas faltas y pocas salidas, se entiende que pueden ser estudiantes reservados, sin embargo hace falta trabajar en sus tecnicas de estudio para que haya un mejor desempeño academico.
+
+ - Perfil de estudiante 1: este grupo de estudiantes mantienen un tiempo de estudio bajo, y además, una cantidad considerable de tiempo libre, ausencias y bastantes salidas; se interpreta que es un grupo de estudiantes más social, es recomendable darles seguimiento en cuanto a sus asistencias y apoyarlos con recomendaciones para la gestión del tiempo.
+
+ - Perfil de estudiante 2: este grupo de estudiantes tienen un alto grado de tiempo de estudio, bastante tiempo libre, una cantidad de ausencias moderadas y pocas salidas; este es el perfil de estudiantes con un buen desempeño academico, lo recomedable es buscar las herramientas para que mantengan este rendimiento, con incentivos o con retos que mantengan su interes en el estudio.
+
+ - Perfil de estudiante 3: este grupo de estudiantes cuenta con un bajo tiempo de estudio, un tiempo libre moderado y salidas altas, sin embargo, lo más llamativo son la cantidad masiva de ausencias, por lo que este grupo debe de catalogarse como estudiantes en riesgo crítico; se sugiere que se tome iniciativa inmediata y se asigne un responsable para conocer las razones de las ausencias y que lo ayude con la regularización en temas clave de sus clases.
+
+////// CONCLUSIONES //////
+El aprendizaje supervisado permitió crear modelos que busquen predecir posibles reprobados, al tener datos completos de los alumnos analizados, estos modelos pueden ser evaluados y ajustados a los cambios a futuro de estas estadísticas. Permitió encontrar la mejor forma de predecir los reprobados en G3 sin conocer los resultados de este dato.
+El aprendizaje no supervisado es muy útil para encontrar los patrones y analizar las grandes cantidades de alumnos. Gracias a los promedios de diferentes datos como el tiempo de estudio, salidas, tiempo libre y salidas, podemos sacar conclusiones acerca de los diferentes perfiles de estudiantes y realizar estrategias para abordarlos de diferente forma en su rendimiento escolar.
