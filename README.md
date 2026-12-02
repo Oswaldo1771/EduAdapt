@@ -2,7 +2,7 @@
 
 Aprendizaje supervisado, aprendizaje no supervisado, aprendizaje por refuerzo y redes neuronales convolucionales.
 
-# Cada uno de ustedes debe poner usar este comando:
+# Para poder descargar el entorno en Anaconda, es necesario el siguiente comando:
 
 conda env create -f environment.yml
 
