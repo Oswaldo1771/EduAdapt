@@ -6,6 +6,10 @@ Aprendizaje supervisado, aprendizaje no supervisado, aprendizaje por refuerzo y 
 
 conda env create -f environment.yml
 
+# Para poder ejecutar la aplicación se usa el siguiente comando:
+
+streamlit run app/app.py
+
 
 
 Documentación de Datasets - EduAdapt
